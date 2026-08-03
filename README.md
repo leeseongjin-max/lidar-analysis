@@ -1,3 +1,3 @@
-# lidar-analysis
-ros2-velodyne-basics
-ros2-Livox-MID70
+# lidar
+ros2-velodyne-basics / Livox-MID70
+
