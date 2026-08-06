@@ -1,1 +1,27 @@
+#1
+source /opt/ros/humble/setup.bash
 
+ros2 launch velodyne_driver velodyne_driver_node-VLP16-launch.py
+
+#2
+source /opt/ros/humble/setup.bash
+
+ros2 launch velodyne_pointcloud velodyne_transform_node-VLP16-launch.py
+
+#3
+source /opt/ros/humble/setup.bash
+
+ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 map velodyne
+``
+
+#4
+source /opt/ros/humble/setup.bash
+
+rviz2
+
+
+
+#check this ip
+192.168.1.100
+
+255.255.255.0
